@@ -1,0 +1,58 @@
+/*=========GLOBAL RESET=========*/
+/*Removes default browser spacing and sets border-box size*/
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+/*Enables smooth scrolling when navigation*/
+html{
+    scroll-behaviour:smooth;
+}
+/*Main page styling*/
+body{
+background:hotpink;
+color:white;
+font-family:Arial, Helvetica, sans-serif;
+min-height:100vh;
+}
+/*Applies the same font to form controls*/
+button,input,select{
+    font-family:inherit;
+}
+/*=========BUTTON STYLING=========*/
+button{
+    background:turquoise;
+    border:0;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+button:hover{
+    background:deepskyblue;
+}
+/*===========HEADER STYLING=========*/
+.topbar{
+    min-height:82px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    background:darkblue;
+    color:white;
+    padding:15px 4%;
+   
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+/*Netra logo styling*/
+.brand-logo{
+    background:blueviolet;
+    border-radius:10px;
+    
+}
